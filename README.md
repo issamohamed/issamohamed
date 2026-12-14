@@ -55,6 +55,8 @@ Currently open to software engineering, frontend, and technical roles.
 
 **Caravan** — A concept check-in system for medical clinics that I made to bring my own twist to medical intake, since I work in clinic operations and see how dated the flow of information can be on the backend for care team providers. Patients check in on their own phone with a few short questions, in wording that adapts to their answers and never their age, and if they get stuck, a staff member comes to them. On the backend, the care team gets a web app that shows who has arrived, what's already done and what still needs attention, flagging things like expired insurance, possible duplicate charts and errors in referral files while leaving every decision to a person. It's a working demo built entirely on made-up patients, meant to show how intake could be easier for the people who avoid the kiosk and for the care teams who repeat the same steps all day.
 <img width="1800" height="1125" alt="image" src="https://github.com/user-attachments/assets/3cc36f1a-dbac-43a0-ac6a-69d02158f533" />
+<img width="2618" height="1730" alt="image" src="https://github.com/user-attachments/assets/ad18d495-1008-49b3-838e-d91e98b3b7bb" />
+
 <img width="1642" height="872" alt="image" src="https://github.com/user-attachments/assets/5364591c-eac5-4f16-81e2-2ee09aaffaeb" />
 
 
